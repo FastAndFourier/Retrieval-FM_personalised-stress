@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+dist/
+build/
+
+# Env
+.env
+.python-version
+
+# Data & embeddings
+data/
+embeddings/
+*.npz
+*.h5
+*.hdf5
+*.csv
+
+# Logs & results
+logs/
+final_logs/
+*.log
+perf.json
+
+# Plots & figures
+*.png
+*.pdf
+*.svg
+
+# Notebooks checkpoints
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+
+# uv
+.uv/
+uv.lock
