@@ -3,7 +3,7 @@
 Code for the paper:
 
 > **Retrieval-Augmented Personalisation for Wearable Stress Detection using Frozen Foundation Models**
-> [[arXiv preprint]](https://arxiv.org/abs/2606.24985v1)
+> https://dl.acm.org/doi/10.1145/3776591.3836729
 
 Lightweight retrieval-augmented personalisation for wearable-based stress detection. Frozen foundation model embeddings (MOMENT, Chronos, HuBERT) are used to retrieve similar physiological patterns from a target user's history. Retrieved patterns are encoded into a personalisation embedding via a SetTransformer and combined with base representations in a CNN-Transformer encoder through FiLM modulation. No labelled user data required at inference.
 
