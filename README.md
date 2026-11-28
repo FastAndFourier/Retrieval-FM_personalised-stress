@@ -53,3 +53,22 @@ Only WESAD preprocessing (`load_wesad` in `load_dataset.py`) ships here. To add 
 | `ctxt_eda`, `ctxt_bvp`, `ctxt_temp`, `ctxt_acc_x`, `ctxt_acc_y`, `ctxt_acc_z` | float32 array | pre-window history, decimated to 4 Hz and left-zero-padded to a fixed length |
 
 One row per sliding window. See `load_wesad` for a reference implementation (windowing, context extraction, label voting).
+
+## Citation
+
+If you use this code, please cite:
+
+```bibtex
+
+@inproceedings{simon2026retrieval,
+	title = {Retrieval-{Augmented} {Personalization} with {Foundation} {Models} for {Wearable} {Stress} {Detection}},
+	doi = {10.1145/3776591.3836729},
+	booktitle = {Companion {Publication} of the 28th {International} {Conference} on {Multimodal} {Interaction}},
+	publisher = {Association for Computing Machinery},
+	author = {Simon, Louis and Chetouani, Mohamed},
+	month = oct,
+	year = {2026},
+	pages = {270--282},
+}
+
+```
